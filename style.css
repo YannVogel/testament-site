@@ -1,0 +1,75 @@
+/* Couleurs de l'application (src/ui/theme/tokens.ts) ; polices système : le site ne charge rien de tiers. */
+:root {
+  --ink: #2a2118;
+  --parchment: #e8dcbe;
+  --paper: #f3ead3;
+  --muted: #6b563a;
+  --green: #4f6b3c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--parchment);
+  color: var(--ink);
+  font: 18px/1.6 Georgia, 'Times New Roman', serif;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2.5rem 1rem 4rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+header img {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.2;
+  font-variant: small-caps;
+}
+
+h2 {
+  margin-top: 2rem;
+  font-size: 1.3rem;
+  font-variant: small-caps;
+  border-bottom: 1px solid var(--muted);
+}
+
+.muted {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.card {
+  padding: 1rem 1.25rem;
+  background: var(--paper);
+  border: 1px solid var(--muted);
+  border-radius: 4px;
+}
+
+a {
+  color: var(--green);
+}
+
+footer {
+  margin-top: 3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
